@@ -13,7 +13,7 @@ Noviembre de 2019, Córdoba, Argentina.
 
 ## Índice de contenidos
 **1. Introducción**  
-1.1. ¿Qué es MatrixModG?  
+[1.1. ¿Qué es MatrixModG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG)  
 1.2. ¿Qué hace MatrixmodG?  
 1.3. Ventajas de usar MatrixmodG  
 1.4. Lista de comandos  
@@ -28,4 +28,3 @@ Noviembre de 2019, Córdoba, Argentina.
 2.4. Device Drivers Linux  
 2.5. Asignación de memoria en el kernel  
 2.6. Sincronización en el kernel de Linux  
-
