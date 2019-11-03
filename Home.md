@@ -1,0 +1,31 @@
+![Alt text](img/matrixmodG_intro5.png "Header MatrixMoG Project")
+# Proyecto MatrixModG
+
+Bienvenido a la wiki del proyecto MatrixModG!
+
+- Autor de proyecto: Sosa Ludueña Gabriel.
+- Director de proyecto: Doctor Micolini Orlando.
+- Laboratorio de Arquitectura de Computadoras (LAC).
+- Facultad de Ciencias Exactas, Físicas y Naturales (FCEFyN).
+- Universidad Nacional de Córdoba (UNC).
+
+Noviembre de 2019, Córdoba, Argentina.
+
+## Índice de contenidos
+**1. Introducción**  
+1.1. ¿Qué es MatrixModG?  
+1.2. ¿Qué hace MatrixmodG?  
+1.3. Ventajas de usar MatrixmodG  
+1.4. Lista de comandos  
+1.5. Macros disponibles  
+1.6. Arquitecturas de alto nivel  
+
+
+**2. Fundamentos Teóricos**  
+2.1. Redes de Petri  
+2.2. Redes de Petri Generalizadas  
+2.3. Kernel de Linux  
+2.4. Device Drivers Linux  
+2.5. Asignación de memoria en el kernel  
+2.6. Sincronización en el kernel de Linux  
+
