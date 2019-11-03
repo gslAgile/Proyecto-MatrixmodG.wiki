@@ -28,3 +28,7 @@ Noviembre de 2019, Córdoba, Argentina.
 2.4. Device Drivers Linux  
 2.5. Asignación de memoria en el kernel  
 2.6. Sincronización en el kernel de Linux  
+
+
+## Descargas
+Ultimo lanzamiento: Próximamente   

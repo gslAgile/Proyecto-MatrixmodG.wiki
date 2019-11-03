@@ -4,7 +4,7 @@
 La idea de su creación es llevar al espacio usuario una nueva herramienta para gestionar RDPG aumentando el rendimiento en su gestión gracias a los privilegios que provee el kernel de Linux.
 
 ![Alt text](img/interfaces.png "Driver MatrixModG")
-El driver MatrixmodG se lo puede entender como un nueva funcionalidad del sistema operativo Linux, ya que esta disponible para todo el espacio usuario. El driver puede ser utilizado por cualquier aplicación del espacio usuario como la terminal de Linux o cualquier programa que tenga la posibilidad de utilizar llamadas al sistema.
+El driver MatrixmodG se lo puede entender como una nueva funcionalidad del sistema operativo Linux, ya que esta disponible para todo el espacio usuario. El driver puede ser utilizado por cualquier aplicación del espacio usuario como la terminal de Linux o cualquier programa que tenga la posibilidad de utilizar llamadas al sistema.
 Por ejemplo, actualmente se crearon las librerías asociadas la driver para ser utilizadas en programas de C y C++ tratando las RDPG como un objeto que trabaja por detrás con el kernel de Linux a través de la interacción con llamadas al sistema entre el programa y el file device (archivo de dispositivo) del driver MatrixmodG.
 
 ## Funcionamiento general
