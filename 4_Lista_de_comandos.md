@@ -1,7 +1,7 @@
 # Comandos MatrixModG
 Para ingresar los parámetros de creación, configuración y gestión de una RDPG desde el espacio usuario hacia  el kernel y viceversa se necesita de un conjunto de comandos que sean interpretados por el DDL MatrixmodG para llevar a cabo todas las operaciones que este provee.
 
-   ![Alt text](img/comandos_GIF.gif "Comandos MatrixModG")
+![Alt text](img/comandos_GIF.gif "Comandos MatrixModG")
 
 
 El archivo de dispositivo del DDL MatrixModG se denomina /proc/matrixmodG_fd, cada escritura que se realiza sobre el archivo de dispositivo es considerada un comando. Si el comando es interpretado por el driver se realiza una operación asociada, en caso de no interpretar el comando el driver notifica el error por la salida de diagnóstico del kernel y no realiza ninguna otra operación. Los comandos que interpreta el driver se agrupan en cinco tipos diferentes relacionados con el tipo de operación que realiza cada uno de estos. Los tipos de comando que reconoce el driver son:
