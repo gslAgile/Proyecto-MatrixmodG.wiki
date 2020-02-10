@@ -1,21 +1,26 @@
 # Driver MatrixModG
 **MatrixmodG** es un device driver de Linux que sirve para gestionar Redes de Petri Generalizadas (RDPG) en el kernel.
 
-La idea de su creación es llevar al espacio usuario una nueva herramienta para gestionar RDPG aumentando el rendimiento en su gestión gracias a los privilegios que provee el kernel de Linux.
+Su creación permite aprovechar la capacidad de comunicación de procesos y el rendimiento del kernel desde programas y aplicaciones de espacio usuario para solucionar, controlar y simular problemas de concurrencia complejos mediante el uso de RDPG.
 
 ![Alt text](img/interfaces.png "Driver MatrixModG")
 El driver MatrixmodG se lo puede entender como una nueva funcionalidad del sistema operativo Linux, ya que esta disponible para todo el espacio usuario. El driver puede ser utilizado por cualquier aplicación del espacio usuario como la terminal de Linux o cualquier programa que tenga la posibilidad de utilizar llamadas al sistema.
-Por ejemplo, actualmente se crearon las librerías asociadas la driver para ser utilizadas en programas de C y C++ tratando las RDPG como un objeto que trabaja por detrás con el kernel de Linux a través de la interacción con llamadas al sistema entre el programa y el file device (archivo de dispositivo) del driver MatrixmodG.
+Por ejemplo, actualmente se crearon las librerías asociadas al driver para ser utilizadas en programas de C y C++ tratando las RDPG como un objeto que trabaja por detrás con el kernel de Linux a través de la interacción con llamadas al sistema entre el programa y el file device (archivo de dispositivo) /proc/matrixmodG_fd del driver MatrixmodG.
 
-## Funcionamiento general
-De manera resumida todo el trabajo realizado funciona como se describe en las figuras que siguen a continuación.
-![Alt text](img/libMatrixmodG.png "Espacio kernel")<p align="center">**Figura 1** Funciones desde espacio usuario.</p>
 
-La figura 1 muestra como un código de espacio usuario puede hacer uso del driver mediante la inclusión de la librería <libMatrixmodG.hpp>, la misma procesa los datos para convertirlos a cadenas de carácter y armar los comandos interpretados por el driver, que se envían a través de llamadas al sistema logrando la comunicación con el driver MatrixmodG desde su file device (o archivo de dispositivo) asociado, denominado fd_matrixmodG.
+## Instalación de driver MatrixmodG en Linux
+Para utilizar el DDL MatrixModG en su sistema operativo Linux, seguir los siguientes pasos:
+- Descargar la ultima versión estable del proyecto MatrixmodG ([descargar](https://github.com/gslAgile/Proyecto-MatrixmodG/releases)).
+- Descomprimir el proyecto en un directorio destino.
+- Ingresar a la carpeta /Proyecto-MatrixmodG-sv/matrixmodG.
+- Ingresar a una terminal de Linux (Ctrl+Alt+T).
+- Desde la terminal de Linux ingresar a modo administrador ejecutando el siguiente comando: sudo su (se solicita la clave de usuario para aceptar hacer cambios en el sistema con permisos avanzados).
+- Generar el archivo ejecutable (archivo con extensión .ko) del DDL MatrixmodG a través de la compilación del DDL mediante el makefile disponible ejecutando el siguiente comando: make.
+- Siguiendo en modo administrador Instalar el modulo al sistema ejecutando el siguiente comando: insmod matrixmodG_SV1.ko   
 
-![Alt text](img/kernel_space.png "Espacio kernel")<p align="center">**Figura 2** Funciones desde espacio kernel.</p>
+El siguiente video muestra la secuencia de pasos descritos anteriormente.
 
-La figura 2 muestra como desde el lado del kernel se reciben todas las peticiones del espacio usuario en cadenas de carácter, que son los comandos interpretados por el driver. Ante operaciones de escritura, el driver MatrixmodG siempre se encuentra interpretando los comandos y procesando las cadenas para extraer los datos adecuados de cada comando. De esta forma se puede realizar la operación asociada a la solicitud de un usuario, también para el caso de las lecturas al driver se convierten todos los datos del kernel a cadenas de carácter para enviarlos adecuadamente al espacio usuario.
+
 
 
 ## Características del driver MatrixmodG

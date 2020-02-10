@@ -14,14 +14,15 @@ Noviembre de 2019, Córdoba, Argentina.
 ## Índice de contenidos
 **1. Introducción**  
 [1.1. ¿Qué es MatrixModG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG)  
-1.2. ¿Qué hace MatrixmodG?  
+[1.2. ¿Qué hace MatrixmodG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)  
 1.3. Ventajas de usar MatrixmodG  
 1.4. Lista de comandos  
 1.5. Macros disponibles  
-1.6. Arquitecturas de alto nivel  
+1.6. Librerías LibMatrixmodG   
+1.7. Arquitecturas de alto nivel  
 
 
-**2. Fundamentos Teóricos**  
+**2. Detalles de fundamentos y características**  
 2.1. Redes de Petri  
 2.2. Redes de Petri Generalizadas  
 2.3. Kernel de Linux  
@@ -31,4 +32,4 @@ Noviembre de 2019, Córdoba, Argentina.
 
 
 ## Descargas
-Ultimo lanzamiento: Próximamente   
+Ultimo lanzamiento: [Download](https://github.com/gslAgile/Proyecto-MatrixmodG/releases)   
