@@ -16,7 +16,7 @@ Noviembre de 2019, Córdoba, Argentina.
 [1.1. ¿Qué es MatrixModG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG)  
 [1.2. ¿Qué hace MatrixmodG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)  
 1.3. Ventajas de usar MatrixmodG  
-1.4. Lista de comandos  
+[1.4. Lista de comandos](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos)  
 1.5. Macros disponibles  
 1.6. Librerías LibMatrixmodG   
 1.7. Arquitecturas de alto nivel  
