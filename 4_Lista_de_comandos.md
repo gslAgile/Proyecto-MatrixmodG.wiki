@@ -1,7 +1,7 @@
 # Comandos MatrixModG
 Para ingresar los parámetros de creación, configuración y gestión de una RDPG desde el espacio usuario hacia  el kernel y viceversa se necesita de un conjunto de comandos que sean interpretados por el DDL MatrixmodG para llevar a cabo todas las operaciones que este provee.
 
-->![Alt text](img/comandos_GIF.gif "Comandos MatrixModG")<-
+   ![Alt text](img/comandos_GIF.gif "Comandos MatrixModG")
 
 
 El archivo de dispositivo del DDL MatrixModG se denomina /proc/matrixmodG_fd, cada escritura que se realiza sobre el archivo de dispositivo es considerada un comando. Si el comando es interpretado por el driver se realiza una operación asociada, en caso de no interpretar el comando el driver notifica el error por la salida de diagnóstico del kernel y no realiza ninguna otra operación. Los comandos que interpreta el driver se agrupan en cinco tipos diferentes relacionados con el tipo de operación que realiza cada uno de estos. Los tipos de comando que reconoce el driver son:
@@ -17,7 +17,7 @@ El archivo de dispositivo del DDL MatrixModG se denomina /proc/matrixmodG_fd, ca
 
 Comando matrixmodG      | Descripción general
 :---------------------- | -------------------
-<p>RDPG config alloc_mode **m**</p> <br><br> Ejemplo de uso: <br> RDPG config alloc_mode 3 | Este comando indica al driver matrixmodG que deberá configurar las asignaciones de memoria para cada uno de los componentes de la RDPG con el modo m. <br><br> **m**: Indica el modo de asignación de memoria a utilizar. Puede ser 1, 2, 3, 4 o 5 ver sección de “Construcción y creación de objetos en el kernel” para más detalle.
+RDPG config alloc_mode **m** <br><br> Ejemplo de uso: <br> RDPG config alloc_mode 3 | Este comando indica al driver matrixmodG que deberá configurar las asignaciones de memoria para cada uno de los componentes de la RDPG con el modo m. <br><br> **m**: Indica el modo de asignación de memoria a utilizar. Puede ser 1, 2, 3, 4 o 5 ver sección de “Construcción y creación de objetos en el kernel” para más detalle.
 RDPG config vdim **n** <br><br> Ejemplo de uso: <br> RDPG config vdim 15 | Este comando indica al driver MatrixmodG configurar el parámetro de dimensión de visualización de componentes (vdim) de la RDPG con el entero n. <br><br>**n:** Número entero que indica el valor al que se desea configurar vdim en la RDPG. Sus valores van de un mínimo a un máximo restringidos por el propio driver.
 RDPG config posVP **n** <br><br> Ejemplo de uso: <br>RDPG config posVP 100 | Este comando indica al driver MatrixmodG que debe configurar la posición de vista de plazas (posVP) con el entero n. <br><br> **n:** Número entero que indica el valor al que se desea configurar posVP. Sus valores van de 0 a la cantidad de plazas que tenga la RDPG_o cargada en el kernel.
 RDPG config posVT **n** <br><br>Ejemplo de uso:<br> RDPG config posVT 100 | Este comando indica al driver matrixmodG que debe configurar la posición de vista de transiciones (posVT) con el entero n. <br><br> **n:** Número entero que indica el valor al que se desea configurar posVT. Sus valores van de 0 a la cantidad de transiciones que tenga la RDPG_o cargada en el kernel.
