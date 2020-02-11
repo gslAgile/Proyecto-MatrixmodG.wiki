@@ -13,6 +13,63 @@ El archivo de dispositivo del DDL MatrixModG se denomina /proc/matrixmodG_fd, ca
 
 <br>
 
+
+### Listas de comandos disponibles DDL MatrixModG
+
+Comandos de configuración de parámetros    |
+:---------------------- |
+RDPG config alloc_mode **m** |
+RDPG config vdim **n** |
+RDPG config posVP **n** |
+RDPG config posVT **n** |
+
+<br>
+
+Comandos de configuración de la RDPG y sus componentes |
+:---------------------- |
+create RDPG **n_m** |
+RDPG add **comp posn_posm_v** |
+RDPG add **comp pos_v** |
+RDPG set vG **pos_v** |
+RDPG inc vHQCV **pos** |
+RDPG dec vHQCV **pos** |
+RDPG confirm |
+RDPG delete |
+
+<br>
+
+
+Comandos de reportes de información de la RDPG y sus componentes |
+:---------------------- |
+RDPGinfo name |
+RDPGinfo places |
+RDPGinfo transitions |
+RDPGinfo shots |
+RDPGinfo shot_result |
+RDPGinfo memory |
+RDPGinfo **comp** |
+RDPG get tokens **place** |
+RDPG get vHD **element** |
+
+
+<br>
+
+Comandos de control del comportamiento de la RDPG |
+:---------------------- |
+RDPG shoot **nt** |
+
+<br>
+
+Comandos de lectura de componentes de la RDPG |
+:---------------------- |
+RDPG cat **comp** |
+
+<br>
+
+
+
+
+### Detalle de comandos DDL MatrixmodG
 **Comandos de configuración de parámetros**
 
 Comando matrixmodG      | Descripción general
