@@ -13,7 +13,7 @@ Para utilizar el DDL MatrixModG en su sistema operativo Linux, seguir los siguie
 - Descargar la ultima versión estable del proyecto MatrixmodG ([descargar](https://github.com/gslAgile/Proyecto-MatrixmodG/releases)).
 - Descomprimir el proyecto en un directorio destino.
 - Ingresar a la carpeta /Proyecto-MatrixmodG-sv/matrixmodG.
-- Desde eldirectorio /Proyecto-MatrixmodG-sv/matrixmodG ingresar a una terminal de Linux.
+- Desde el directorio /Proyecto-MatrixmodG-sv/matrixmodG ingresar a una terminal de Linux.
 - Desde la terminal de Linux ingresar a modo administrador ejecutando el siguiente comando: ```sudo su``` (se solicita la clave de usuario para aceptar hacer cambios en el sistema con permisos avanzados).
 - Generar el archivo ejecutable (archivo con extensión .ko) del DDL MatrixmodG a través de la compilación del DDL mediante el makefile disponible ejecutando el siguiente comando: ```make```
 - Siguiendo en modo administrador Instalar el modulo al sistema ejecutando el siguiente comando: ```insmod matrixmodG_SV1.ko```   

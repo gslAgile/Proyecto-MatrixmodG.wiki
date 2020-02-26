@@ -2,7 +2,7 @@
 El **DDL MatrixModG** impacta positivamente en los programas y aplicaciones de espacio usuario que lo utilizan.
 
 * Permite la solución de problemas de concurrencia complejos.
-* Mejora significativamente el rendimiento promedio de programas y aplicaciones en la gestion de RDPG.
+* Mejora significativa del rendimiento promedio de programas y aplicaciones en la gestion de RDPG.
 * Es una herramienta totalmente independiente del lenguaje de programación a utilizar en la capa de aplicación.
 * Posibilita la solución de problemas de concurrencia con múltiples aplicaciones simultáneamente.
 

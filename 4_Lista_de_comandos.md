@@ -48,6 +48,7 @@ RDPGinfo shots |
 RDPGinfo shot_result |
 RDPGinfo memory |
 RDPGinfo **comp** |
+RDPGinfo empty |
 RDPG get tokens **place** |
 RDPG get vHD **element** |
 
@@ -79,11 +80,16 @@ RDPG config vdim **n** <br><br> Ejemplo de uso: <br> RDPG config vdim 15 | Este 
 RDPG config posVP **n** <br><br> Ejemplo de uso: <br>RDPG config posVP 100 | Este comando indica al driver MatrixmodG que debe configurar la posición de vista de plazas (posVP) con el entero n. <br><br> **n:** Número entero que indica el valor al que se desea configurar posVP. Sus valores van de 0 a la cantidad de plazas que tenga la RDPG_o cargada en el kernel.
 RDPG config posVT **n** <br><br>Ejemplo de uso:<br> RDPG config posVT 100 | Este comando indica al driver matrixmodG que debe configurar la posición de vista de transiciones (posVT) con el entero n. <br><br> **n:** Número entero que indica el valor al que se desea configurar posVT. Sus valores van de 0 a la cantidad de transiciones que tenga la RDPG_o cargada en el kernel.
 
-<br>
+<br><br>
 
 **Comandos de configuración de la RDPG y sus componentes**
 
-<br>
+Comando matrixmodG      | Descripción general
+:---------------------- | -------------------
+RDPGinfo empty <br><br> **Ejemplo de uso:** <br> RDPGinfo empty | El comando indica si la RDPG del kernel se encuentra vacía o no.
+
+
+<br><br>
 
 **Comandos de reportes de información de la RDPG y sus componentes**
 
