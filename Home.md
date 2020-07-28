@@ -32,11 +32,11 @@ Noviembre de 2019, Córdoba, Argentina.
 
 **3. Ejemplos**  
 [3.1. Ejemplo POO 1: Protección de inclusion](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1)   
-3.2. Ejemplo POO 2: Una Clase en C   
+[3.2. Ejemplo POO 2: Una Clase en C](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)   
 
 **4. Anexos**   
-4.1. Documentación completa   
-4.2. Papper de proyecto   
+[4.1. Documentación completa](https://github.com/gslAgile/Proyecto-MatrixmodG/blob/master/doc/PI_INFORME_VC.pdf)   
+[4.2. Papper de proyecto](https://github.com/gslAgile/Proyecto-MatrixmodG/blob/master/doc/Papper_Driver_RDPG.pdf)   
 
 
 ## Descargas
