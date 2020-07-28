@@ -3,13 +3,13 @@
 Para lograr obtener una estructura al estilo de una clase en el lenguaje C se pueden seguir patrones de diseño que permitan un estilo de programación en base al paradigma orientado a objeto, en resumen se deberá cumplir con:
 - Uso de estructura de datos adaptada al estilo de una clase.
 - Uso de estructuras opacas para lograr mayor encapsulamiento de datos.
-- Protección de inclusión en los archivos de cabecera.
+- Protección de inclusión en los archivos de cabecera para incluir clases creadas en cualquier parte del código fuente global.
 
 Con estos patrones de diseño definir una clase en el lenguaje C es bastante sencillo. Por ejemplo la clase personas seria simplemente como muestran los siguientes códigos.
 
 **Archivo cabecera de la clase:**   
 
-```
+```c++
 // Persona_c.h
 #ifndef CLASE_PERSONA_H                   /* protección de inclusión */
 #define CLASE_PERSONA_H
@@ -41,11 +41,10 @@ int alturaPersona(Persona_c *p);
 
 
 #endif /* CLASE_PERSONA_H */
-
 ```
 
 **Archivo fuente de la clase:**   
-```
+```c++
 // Persona_c.c
 /* Asignación de métodos a vtable de clase persona*/
 struct p_metodos vtable_Persona = {
@@ -67,13 +66,12 @@ extern void new_Persona(Persona_c *p){
 /* Implementación de métodos de clase Persona*/
 int edadPersona(Persona_c *p){ return p->edad; }
 int alturaPersona(Persona_c *p){ return p->altura; }
-
 ```
 
 Utilizando el diseño propuesto sobre una función principal, ya sea desde el espacio usuario (programa de C) o el kernel de Linux (Device Driver Linux), se puede observar un estilo de programación basado en el paradigma orientado a objetos, tal como muestra el siguiente ejemplo:
 
 **Función principal en un programa C de espacio usuario:**   
-```
+```c++
 // main.c
 #include “Persona_C.h” /* inclusión librería de clase persona*/
 
@@ -90,7 +88,7 @@ printf("Altura de persona: %d \n", persona_1.metodos->getAltura(&persona_1));
 ```
 
 **Función principal de un Device Driver Linux en C de espacio kernel:**   
-```
+```c++
 // mi_driver.c
 #include <linux/module.h>
 #include "Persona_c.h"     /* inclusión librería de clase persona*/

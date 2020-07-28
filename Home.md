@@ -13,10 +13,10 @@ Noviembre de 2019, Córdoba, Argentina.
 
 ## Índice de contenidos
 **1. Introducción**  
-[1.1. ¿Qué es MatrixModG?](introduccion/Que_es_MatrixmodG)  
-[1.2. ¿Qué hace MatrixmodG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/1-2_Que_hace_MatrixmodG)  
-[1.3. Ventajas de usar MatrixmodG](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/1-3_ventajas_MatrixmodG)   
-[1.4. Lista de comandos](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/1-4_Lista_de_comandos)  
+[1.1. ¿Qué es MatrixModG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG)  
+[1.2. ¿Qué hace MatrixmodG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)  
+[1.3. Ventajas de usar MatrixmodG](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ventajas_MatrixmodG)   
+[1.4. Lista de comandos](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos)  
 1.5. Librerías LibMatrixmodG   
 1.6. Macros disponibles  
 1.7. Arquitecturas de alto nivel  
@@ -31,7 +31,7 @@ Noviembre de 2019, Córdoba, Argentina.
 2.6. Sincronización en el kernel de Linux  
 
 **3. Ejemplos**  
-[3.1. Ejemplo POO 1: Proteccion de inclusion](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/2-1_RedesDePetri)   
+[3.1. Ejemplo POO 1: Protección de inclusion](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1)   
 3.2. Ejemplo POO 2: Una Clase en C   
 
 **4. Anexos**   
