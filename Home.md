@@ -13,7 +13,7 @@ Noviembre de 2019, Córdoba, Argentina.
 
 ## Índice de contenidos
 **1. Introducción**  
-[1.1. ¿Qué es MatrixModG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/1-1_Que_es_MatrixmodG)  
+[1.1. ¿Qué es MatrixModG?](introduccion/Que_es_MatrixmodG)  
 [1.2. ¿Qué hace MatrixmodG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/1-2_Que_hace_MatrixmodG)  
 [1.3. Ventajas de usar MatrixmodG](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/1-3_ventajas_MatrixmodG)   
 [1.4. Lista de comandos](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/1-4_Lista_de_comandos)  
@@ -23,7 +23,7 @@ Noviembre de 2019, Córdoba, Argentina.
 
 
 **2. Detalles de fundamentos y características**  
-[2.1. Redes de Petri](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/marco\ teorico\ y\ fundamentos/RedesDePetri)   
+[2.1. Redes de Petri](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetri)   
 2.2. Redes de Petri Generalizadas  
 2.3. Kernel de Linux  
 2.4. Device Drivers Linux  
