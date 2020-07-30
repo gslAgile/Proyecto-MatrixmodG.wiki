@@ -1,11 +1,11 @@
-# Ejemplo POO 2: Una clase en C
+# Ejemplo POO 2: Definición de Clases en C (user space)
 
-Para lograr obtener una estructura al estilo de una clase en el lenguaje C se pueden seguir patrones de diseño que permitan un estilo de programación en base al paradigma orientado a objeto, en resumen se deberá cumplir con:
+Para lograr obtener una estructura al estilo de una clase en el lenguaje C se pueden seguir patrones de diseño que permitan un estilo de programación en base al paradigma de programación orientado a objeto, en resumen se deberá cumplir con:
 - Uso de estructura de datos adaptada al estilo de una clase.
 - Uso de estructuras opacas para lograr mayor encapsulamiento de datos.
 - Protección de inclusión en los archivos de cabecera para incluir clases creadas en cualquier parte del código fuente global.
 
-Con estos patrones de diseño definir una clase en el lenguaje C es bastante sencillo. Por ejemplo la clase personas seria simplemente como muestran los siguientes códigos.
+Con estos patrones de diseño del lenguaje C definir una clase es bastante sencillo. Por ejemplo la clase personas seria simplemente como muestran los siguientes códigos.
 
 **Archivo cabecera de la clase:**   
 
@@ -19,8 +19,8 @@ typedef struct persona_struct Persona_c;  /* estructura opaca de clase persona*/
 /* Vtable de clase persona*/
 struct p_metodos
 {
-int (*getEdad)(Persona_c *);
-int (*getAltura)(Persona_c *);
+  int (*getEdad)(Persona_c *);
+  float (*getAltura)(Persona_c *);
 };
  
 /* Estructura de la clase persona*/
@@ -28,17 +28,17 @@ struct persona_struct
 {
    /* Atributos */
    int edad;
-   int altura;
+   float altura;
  
    /* Metodos */
-   const struct *p_metodos metodos;
+   const struct p_metodos *metodos;
 };
  
 /* Declaración de métodos de clase persona*/
-extern void new_RDPG(Persona_c *p);
-int edadPersona(Persona_c *p);
-int alturaPersona(Persona_c *p);
+void new_Persona(Persona_c *p);
 
+int edadPersona(Persona_c *p);
+float alturaPersona(Persona_c *p);
 
 #endif /* CLASE_PERSONA_H */
 ```
@@ -46,63 +46,54 @@ int alturaPersona(Persona_c *p);
 **Archivo fuente de la clase:**   
 ```c++
 // Persona_c.c
+#include <stdio.h>
+#include <stdlib.h>
+#include "Persona_c.h"
+
 /* Asignación de métodos a vtable de clase persona*/
 struct p_metodos vtable_Persona = {
-  .getEdad = edadPersona,
-  .getAltura = alturaPersona
+	.getEdad = edadPersona,
+	.getAltura = alturaPersona
 };
  
-/* Implementación de constructor de clase Persona*/
-extern void new_Persona(Persona_c *p){
+/* Implementación de constructores de clase Persona*/
+void new_Persona(Persona_c *p){
 
-   /* Asignación de métodos de objeto persona con la vtable de la clase persona. */
-   p->metodos = &vtable_Persona;
+	/* Asignación de métodos de objeto persona con la vtable de la clase persona. */
+	p->metodos = &vtable_Persona;
  
- /* Inicialización por defecto de atributos del objeto. */
-   p->edad= 0;
- p->altura= 0;
+	/* Inicialización por defecto de atributos del objeto. */
+	p->edad= 0;
+	p->altura= 0;
 }
  
 /* Implementación de métodos de clase Persona*/
 int edadPersona(Persona_c *p){ return p->edad; }
-int alturaPersona(Persona_c *p){ return p->altura; }
+float alturaPersona(Persona_c *p){ return p->altura; }
 ```
 
-Utilizando el diseño propuesto sobre una función principal, ya sea desde el espacio usuario (programa de C) o el kernel de Linux (Device Driver Linux), se puede observar un estilo de programación basado en el paradigma orientado a objetos, tal como muestra el siguiente ejemplo:
+Utilizando el diseño propuesto sobre la función principal de un programa de espacio usuario, se puede observar un estilo de programación basado en el paradigma orientado a objetos, tal como muestra el siguiente ejemplo:
 
-**Función principal en un programa C de espacio usuario:**   
+**Uso de clases en función principal espacio usuario:**   
 ```c++
 // main.c
-#include “Persona_C.h” /* inclusión librería de clase persona*/
+#include <stdio.h>
+#include <string.h>
+#include "Persona_c.h"
 
-int main() {
-Persona_c persona_1;
-new_Persona(&persona_1);
-
-printf("Edad de persona: %d \n", persona_1.metodos->getEdad(&persona_1));
-printf("Altura de persona: %d \n", persona_1.metodos->getAltura(&persona_1));
-
-  return 0;
-}
-
-```
-
-**Función principal de un Device Driver Linux en C de espacio kernel:**   
-```c++
-// mi_driver.c
-#include <linux/module.h>
-#include "Persona_c.h"     /* inclusión librería de clase persona*/
- 
-Persona_c persona_1;
- 
-static int __init init_miDriver(void)
+int main()
 {
-    new_Persona(&persona_1);
- 
-    printk(KERN_INFO "Edad de persona: %d \n", persona_1.metodos->getEdad(&persona_1));
-    printK(KERN_INFO "Altura de persona: %d \n", persona_1.metodos->getAltura(&persona_1));  
-}
- 
-module_init(init_miDriver);
+	Persona_c persona_1;
+	new_Persona(&persona_1);
 
-```
+	printf("Edad de persona: %d \n", persona_1.metodos->getEdad(&persona_1));
+	printf("Altura de persona: %.2f \n", persona_1.metodos->getAltura(&persona_1));
+
+	return 0;
+}
+```   
+Para trabajar con objetos con datos de gran tamaño es recomendable crear los objetos usando la **memoria del heap** (memoria reservada en tiempo de ejecución o memoria dinámica). Para esto solo se debe crear un nuevo constructor que permita la creación de objetos usando la memoria del heap. De esta forma se utiliza la memoria de pila (stack) de un proceso para las funciones y metodos que la requieren evitando su saturación. El [ejemplo POO 3](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2) muestra esta idea con el que se obtienen programas mas eficientes en la gestión de memoria. 
+
+
+Los patrones de diseño utilizados, también son validos para el espacio kernel en la implementación y construcción de DDL. El ejemplo muestra la implementación para el kernel de Linux.<br><br>
+

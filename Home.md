@@ -17,26 +17,38 @@ Noviembre de 2019, Córdoba, Argentina.
 [1.2. ¿Qué hace MatrixmodG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)  
 [1.3. Ventajas de usar MatrixmodG](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ventajas_MatrixmodG)   
 [1.4. Lista de comandos](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos)  
+<!-- Comentarios
 1.5. Librerías LibMatrixmodG   
 1.6. Macros disponibles  
-1.7. Arquitecturas de alto nivel  
+1.7. Arquitecturas de alto nivel 
+ -->
+ 
 
 
-**2. Detalles de fundamentos y características**  
+**2. Fundamentos del proyecto**  
 [2.1. Redes de Petri](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetri)   
 2.2. Redes de Petri Generalizadas  
+<!-- Comentarios
 2.3. Kernel de Linux  
 2.4. Device Drivers Linux  
 2.5. Asignación de memoria en el kernel  
 2.6. Sincronización en el kernel de Linux  
+ -->
 
-**3. Ejemplos**  
-[3.1. Ejemplo POO 1: Protección de inclusion](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1)   
-[3.2. Ejemplo POO 2: Una Clase en C](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)   
+**3. Resultados descubiertos por el proyecto**  
+<!-- Comentarios
+3.1. Programas de usuario con mayor rendimiento. 
+3.2. Memoria dinámica en el kernel ¿ Quien es mejor kmalloc o vmalloc? 
+ -->
 
-**4. Anexos**   
-[4.1. Documentación completa](https://github.com/gslAgile/Proyecto-MatrixmodG/blob/master/doc/PI_INFORME_VC.pdf)   
-[4.2. Papper de proyecto](https://github.com/gslAgile/Proyecto-MatrixmodG/blob/master/doc/Papper_Driver_RDPG.pdf)   
+**4. Ejemplos**  
+[4.1. Ejemplo POO 1: Protección de inclusion](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1)   
+[4.2. Ejemplo POO 2: Definición de Clases en C](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)   
+[4.3. Ejemplo POO 3: Instancia de objetos con memoria del heap (user space)](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-3)   
+
+**5. Anexos**   
+[5.1. Documentación completa](https://github.com/gslAgile/Proyecto-MatrixmodG/blob/master/doc/PI_INFORME_VC.pdf)   
+[5.2. Papper de proyecto](https://github.com/gslAgile/Proyecto-MatrixmodG/blob/master/doc/Papper_Driver_RDPG.pdf)   
 
 
 ## Descargas
