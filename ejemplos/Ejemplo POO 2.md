@@ -7,6 +7,7 @@ Para lograr obtener una estructura al estilo de una clase en el lenguaje C se pu
 
 Con estos patrones de diseño del lenguaje C definir una clase es bastante sencillo. Por ejemplo la clase personas seria simplemente como muestran los siguientes códigos.
 
+
 **Archivo cabecera de la clase:**   
 
 ```c++
@@ -42,6 +43,7 @@ float alturaPersona(Persona_c *p);
 
 #endif /* CLASE_PERSONA_H */
 ```
+<br>
 
 **Archivo fuente de la clase:**   
 ```c++
@@ -73,6 +75,8 @@ float alturaPersona(Persona_c *p){ return p->altura; }
 ```
 
 Utilizando el diseño propuesto sobre la función principal de un programa de espacio usuario, se puede observar un estilo de programación basado en el paradigma orientado a objetos, tal como muestra el siguiente ejemplo:
+
+<br>
 
 **Uso de clases en función principal espacio usuario:**   
 ```c++

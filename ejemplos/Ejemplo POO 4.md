@@ -1,6 +1,79 @@
 # Ejemplo POO 4: Definición de clases en C (kernel space)
 
-De la misma forma que el [Ejemplo POO 2](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2) para el espacio usuario, en el espacio kernel de Linux también es posible trabajar con el uso de la POO.
+De la misma forma que el [ejemplo POO 2](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2) del espacio usuario, en el espacio kernel de Linux también es posible trabajar con el uso de la POO.
+
+Para el diseño e implementación de **Device Drivers Linux** (DDL) esto puede ser una ventaja muy util y que ayuda a la reducir la complejidad de los DDL del espacio kernel.
+
+Siguiendo con el ejemplo de la definición de la clase persona, en el espacio kernel seria como muestran los códigos de los siguientes archivos.
+<br><br>
+
+**Archivo cabecera de la clase:**   
+
+```c++
+// Persona_c.h
+#ifndef CLASE_PERSONA_H                   /* protección de inclusión */
+#define CLASE_PERSONA_H
+
+typedef struct persona_struct Persona_c;  /* estructura opaca de clase persona*/
+ 
+/* Vtable de clase persona*/
+struct p_metodos
+{
+  int (*getEdad)(Persona_c *);
+  float (*getAltura)(Persona_c *);
+};
+ 
+/* Estructura de la clase persona*/
+struct persona_struct
+{
+   /* Atributos */
+   int edad;
+   float altura;
+ 
+   /* Metodos */
+   const struct p_metodos *metodos;
+};
+ 
+/* Declaración de métodos de clase persona*/
+void new_Persona(Persona_c *p);
+
+int edadPersona(Persona_c *p);
+float alturaPersona(Persona_c *p);
+
+#endif /* CLASE_PERSONA_H */
+```
+
+<br>
+
+**Archivo fuente de la clase:**   
+```c++
+// Persona_c.c
+#include <stdio.h>
+#include <stdlib.h>
+#include "Persona_c.h"
+
+/* Asignación de métodos a vtable de clase persona*/
+struct p_metodos vtable_Persona = {
+	.getEdad = edadPersona,
+	.getAltura = alturaPersona
+};
+ 
+/* Implementación de constructores de clase Persona*/
+void new_Persona(Persona_c *p){
+
+	/* Asignación de métodos de objeto persona con la vtable de la clase persona. */
+	p->metodos = &vtable_Persona;
+ 
+	/* Inicialización por defecto de atributos del objeto. */
+	p->edad= 0;
+	p->altura= 0;
+}
+ 
+/* Implementación de métodos de clase Persona*/
+int edadPersona(Persona_c *p){ return p->edad; }
+float alturaPersona(Persona_c *p){ return p->altura; }
+```
+<br>
 
 **Función principal de un Device Driver Linux en C de espacio kernel:**   
 ```c++
@@ -17,6 +90,17 @@ static int __init init_miDriver(void)
     printk(KERN_INFO "Edad de persona: %d \n", persona_1.metodos->getEdad(&persona_1));
     printK(KERN_INFO "Altura de persona: %d \n", persona_1.metodos->getAltura(&persona_1));  
 }
+
+static void __exit exit_miDriver(void)
+{
+  printk(KERN_INFO "DDL desinstalado del kernel exitosamente!\n");
+}
  
 module_init(init_miDriver);
+module_exit(exit_miDriver);
 ```
+<br>
+
+Como sucede en el espacio usuario, en el espacio kernel también la memoria de pila (o stack) debe reservarse para el funcionamiento del proceso, mientras que se deberá utilizar la memoria del heap para almacenar objetos con gran cantidad datos. Para esto en el kernel de Linux también es posible usar memoria dinámica aprovechando la flexibilidad de la memoria del heap. El ejemplo POO 5 muestra como instanciar objetos gestionando la memoria de manera eficiente.
+
+
