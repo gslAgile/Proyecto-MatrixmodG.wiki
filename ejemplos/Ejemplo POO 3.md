@@ -4,6 +4,7 @@
 Siguiendo el ejemplo anterior ([ejemplo POO 2](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)) para la definición de clases y ejecución de objetos en C, si se sabe que los objetos consumen mucha memoria es recomendable que utilicen memoria del heap, de esta forma se reduce el riesgo de saturar la memoria de stack.
 
 Para esto solo se debe agregar un nuevo constructor a la definición de la clase para permitir su creación con la memoria del heap. Por ejemplo el constructor de la clase persona seria como sigue:
+<br><br>
 
 ```c++
 Persona_c *new_Persona_inHeap(){
@@ -50,6 +51,7 @@ void delete_Persona_inHeap(Persona_c* p){
 ```
 
 De esta forma los objetos instanciados utilizan la memoria del heap es por lo cual los programas son mas eficientes en la gestión de memoria. Reescribiendo los archivos de la clase persona seria como se muestra a continuación.
+<br><br>
 
 **Archivo cabecera de la clase:**   
 ```c++

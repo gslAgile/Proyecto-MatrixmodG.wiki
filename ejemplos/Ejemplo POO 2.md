@@ -6,7 +6,7 @@ Para lograr obtener una estructura al estilo de una clase en el lenguaje C se pu
 - Protección de inclusión en los archivos de cabecera para incluir clases creadas en cualquier parte del código fuente global.
 
 Con estos patrones de diseño del lenguaje C definir una clase es bastante sencillo. Por ejemplo la clase personas seria simplemente como muestran los siguientes códigos.
-
+<br><br>
 
 **Archivo cabecera de la clase:**   
 
@@ -97,7 +97,6 @@ int main()
 }
 ```   
 Para trabajar con objetos con datos de gran tamaño es recomendable crear los objetos usando la **memoria del heap** (memoria reservada en tiempo de ejecución o memoria dinámica). Para esto solo se debe crear un nuevo constructor que permita la creación de objetos usando la memoria del heap. De esta forma se utiliza la memoria de pila (stack) de un proceso para las funciones y metodos que la requieren evitando su saturación. El [ejemplo POO 3](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2) muestra esta idea con el que se obtienen programas mas eficientes en la gestión de memoria. 
-
 
 Los patrones de diseño utilizados, también son validos para el espacio kernel en la implementación y construcción de DDL. El ejemplo muestra la implementación para el kernel de Linux.<br><br>
 

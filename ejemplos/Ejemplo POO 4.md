@@ -2,7 +2,7 @@
 
 De la misma forma que el [ejemplo POO 2](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2) del espacio usuario, en el espacio kernel de Linux también es posible trabajar con el uso de la POO.
 
-Para el diseño e implementación de **Device Drivers Linux** (DDL) esto puede ser una ventaja muy util y que ayuda a la reducir la complejidad de los DDL del espacio kernel.
+Para el diseño e implementación de **Device Drivers Linux** (DDL) esto puede ser una ventaja muy util y que ayuda a reducir la complejidad de los DDL del espacio kernel.
 
 Siguiendo con el ejemplo de la definición de la clase persona, en el espacio kernel seria como muestran los códigos de los siguientes archivos.
 <br><br>
