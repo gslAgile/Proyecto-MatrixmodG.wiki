@@ -29,7 +29,7 @@ Las plazas gráficamente son representadas por cada una de las flechas que inter
 Cada uno de los arcos representan las diferentes relaciones existentes entre un estados de procesos, recursos y acciones que pueden realizar los procesos en dichos estados.
 
 **Sistema real vs Modelado de sistema (RdP)**   
-![Alt text](img/RdP_animated.gif "Realidad vs Modelo de sistema con RdP")
+![Alt text](../img/RdP_animated.gif "Realidad vs Modelo de sistema con RdP")
 
  <br><br>  
 
