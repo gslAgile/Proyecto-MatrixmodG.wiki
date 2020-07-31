@@ -100,3 +100,5 @@ Para trabajar con objetos con datos de gran tamaño es recomendable crear los ob
 
 Los patrones de diseño utilizados, también son validos para el espacio kernel en la implementación y construcción de DDL. El ejemplo muestra la implementación para el kernel de Linux.<br><br>
 
+
+Descarga el código fuente del ejemplo [aquí](https://github.com/gslAgile/Proyecto-MatrixmodG/tree/master/ejemplos/espacio_usuario/ejemplo_POO_2).

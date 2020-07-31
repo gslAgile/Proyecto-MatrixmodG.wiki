@@ -181,4 +181,6 @@ int main()
 }
 ```
 
-Todo esto también es valido en el espacio kernel. La definición de clases en el kernel de Linux utilizando memoria del heap se realiza de manera muy similar al espacio usuario tal como muestra el ejemplo 5.
+Todo esto también es valido en el espacio kernel. La definición de clases en el kernel de Linux utilizando memoria del heap se realiza de manera muy similar al espacio usuario tal como muestra el ejemplo 5. <br><br>
+
+Descarga el código fuente del ejemplo [aquí](https://github.com/gslAgile/Proyecto-MatrixmodG/tree/master/ejemplos/espacio_usuario/ejemplo_POO_3).

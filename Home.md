@@ -3,7 +3,7 @@
 
 Bienvenido a la wiki del proyecto MatrixModG!
 
-- Autor de proyecto: Sosa Ludueña Gabriel.
+- Autor de proyecto: Ing. Sosa Ludueña Gabriel.
 - Director de proyecto: Doctor Micolini Orlando.
 - Laboratorio de Arquitectura de Computadoras (LAC).
 - Facultad de Ciencias Exactas, Físicas y Naturales (FCEFyN).
@@ -38,7 +38,7 @@ Noviembre de 2019, Córdoba, Argentina.
 **3. Resultados descubiertos por el proyecto**  
 <!-- Comentarios
 3.1. Programas de usuario con mayor rendimiento. 
-3.2. Memoria dinámica en el kernel ¿ Quien es mejor kmalloc o vmalloc? 
+3.2. Memoria dinámica en el kernel ¿Quien es mejor kmalloc o vmalloc? 
  -->
 
 **4. Ejemplos**  

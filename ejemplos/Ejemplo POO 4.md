@@ -11,16 +11,23 @@ Siguiendo con el ejemplo de la definición de la clase persona, en el espacio ke
 
 ```c++
 // Persona_c.h
-#ifndef CLASE_PERSONA_H                   /* protección de inclusión */
+#ifndef CLASE_PERSONA_H                   	/* protección de inclusión */
 #define CLASE_PERSONA_H
 
-typedef struct persona_struct Persona_c;  /* estructura opaca de clase persona*/
+#include <linux/module.h>
+#include <linux/kernel.h>
+
+/* Información del DDL (Device Driver Linux) */
+MODULE_LICENSE("GPL");						/* Licencia del módulo */
+
+
+typedef struct persona_struct Persona_c;  	/* estructura opaca de clase persona*/
  
 /* Vtable de clase persona*/
 struct p_metodos
 {
   int (*getEdad)(Persona_c *);
-  float (*getAltura)(Persona_c *);
+  int (*getAltura)(Persona_c *);
 };
  
 /* Estructura de la clase persona*/
@@ -28,7 +35,7 @@ struct persona_struct
 {
    /* Atributos */
    int edad;
-   float altura;
+   int altura;
  
    /* Metodos */
    const struct p_metodos *metodos;
@@ -38,7 +45,8 @@ struct persona_struct
 void new_Persona(Persona_c *p);
 
 int edadPersona(Persona_c *p);
-float alturaPersona(Persona_c *p);
+int alturaPersona(Persona_c *p);
+
 
 #endif /* CLASE_PERSONA_H */
 ```
@@ -48,8 +56,6 @@ float alturaPersona(Persona_c *p);
 **Archivo fuente de la clase:**   
 ```c++
 // Persona_c.c
-#include <stdio.h>
-#include <stdlib.h>
 #include "Persona_c.h"
 
 /* Asignación de métodos a vtable de clase persona*/
@@ -59,26 +65,26 @@ struct p_metodos vtable_Persona = {
 };
  
 /* Implementación de constructores de clase Persona*/
-void new_Persona(Persona_c *p){
+extern void new_Persona(Persona_c *p){
 
 	/* Asignación de métodos de objeto persona con la vtable de la clase persona. */
 	p->metodos = &vtable_Persona;
  
 	/* Inicialización por defecto de atributos del objeto. */
-	p->edad= 0;
-	p->altura= 0;
+	p->edad = 1;
+	p->altura = 1;
 }
+
  
 /* Implementación de métodos de clase Persona*/
 int edadPersona(Persona_c *p){ return p->edad; }
-float alturaPersona(Persona_c *p){ return p->altura; }
+int alturaPersona(Persona_c *p){ return p->altura; }
 ```
 <br>
 
 **Función principal de un Device Driver Linux en C de espacio kernel:**   
 ```c++
 // mi_driver.c
-#include <linux/module.h>
 #include "Persona_c.h"     /* inclusión librería de clase persona*/
  
 Persona_c persona_1;
@@ -88,7 +94,9 @@ static int __init init_miDriver(void)
     new_Persona(&persona_1);
  
     printk(KERN_INFO "Edad de persona: %d \n", persona_1.metodos->getEdad(&persona_1));
-    printK(KERN_INFO "Altura de persona: %d \n", persona_1.metodos->getAltura(&persona_1));  
+    printk(KERN_INFO "Altura de persona: %d \n", persona_1.metodos->getAltura(&persona_1));  
+
+    return 0;
 }
 
 static void __exit exit_miDriver(void)
@@ -101,6 +109,11 @@ module_exit(exit_miDriver);
 ```
 <br>
 
+**IMPORTANTE:** Tener en cuenta que los registros de punto flotante (float) en el kernel no son de fácil uso. Es por lo cual en este ejemplo se ignoran para no entrar en detalles.
+
 Como sucede en el espacio usuario, en el espacio kernel también la memoria de pila (o stack) debe reservarse para el funcionamiento del proceso, mientras que se deberá utilizar la memoria del heap para almacenar objetos con gran cantidad datos. Para esto en el kernel de Linux también es posible usar memoria dinámica aprovechando la flexibilidad de la memoria del heap. El ejemplo POO 5 muestra como instanciar objetos gestionando la memoria de manera eficiente.
+<br><br>
+
+Descarga el código fuente del ejemplo [aquí](https://github.com/gslAgile/Proyecto-MatrixmodG/tree/master/ejemplos/espacio_kernel/ejemplo_POO_4).
 
 
