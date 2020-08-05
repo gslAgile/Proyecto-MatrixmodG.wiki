@@ -33,6 +33,7 @@ Los siguientes videos muestran la secuencia de pasos descritos anteriormente.
 * Pruebas unitarias e integrales con framework KTF.
 * Pruebas de sistema para fugas de memoria con framework KEDR herramienta LeakCheck.
 
+<br><br>
 [<< Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)
 
 <!-- En preparacion

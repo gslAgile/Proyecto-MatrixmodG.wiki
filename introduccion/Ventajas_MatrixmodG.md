@@ -51,7 +51,7 @@ Los resultados obtenidos son los que se observan en la figura 3.3.
 
 Los resultados demuestran que la aplicación C++ que opera con el DDL MatrixmodG obtiene mejoras significativas de un 30% en promedio, siendo una mejora que se mantiene constante sobre los diferentes números de trabajo sobre la RDPG.
 
-<br>
+<br><br>
 
 [<< Previus page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos)
 

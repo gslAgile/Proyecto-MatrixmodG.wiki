@@ -14,5 +14,5 @@ struct persona_struct {
 
 #endif /* MI_CLASE_H */
 ```
-
+<br><br>
 << Previus page | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)
