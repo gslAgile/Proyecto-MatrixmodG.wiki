@@ -33,6 +33,8 @@ Los siguientes videos muestran la secuencia de pasos descritos anteriormente.
 * Pruebas unitarias e integrales con framework KTF.
 * Pruebas de sistema para fugas de memoria con framework KEDR herramienta LeakCheck.
 
+<< [Home](Home.md) | [Next page](Que_hace_MatrixmodG.md) >>
+
 <!-- En preparacion
 
 ### Diseño POO y uso de patrones de diseño

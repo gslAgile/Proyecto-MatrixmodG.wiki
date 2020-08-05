@@ -53,7 +53,7 @@ Los resultados demuestran que la aplicación C++ que opera con el DDL MatrixmodG
 
 <br>
 
-
+<< [Previus page](/introduccion/Que_hace_MatrixmodG.md) | [Home](Home.md) | [Next page](/introduccion/Lista_de_comandos.md) >>
 
 
 

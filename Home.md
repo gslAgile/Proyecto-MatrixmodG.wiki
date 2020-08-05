@@ -43,7 +43,7 @@ Noviembre de 2019, Córdoba, Argentina.
 
 **4. Ejemplos**  
 [4.1. Ejemplo POO 1: Protección de inclusion](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1)   
-[4.2. Ejemplo POO 2: Definición de Clases en C](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)   
+[4.2. Ejemplo POO 2: Definición de Clases en C (users space)](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)   
 [4.3. Ejemplo POO 3: Instancia de objetos con memoria del heap (user space)](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-3)   
 [4.4. Ejemplo POO 4: Definición de clases en C (kernel space)](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-4)   
 

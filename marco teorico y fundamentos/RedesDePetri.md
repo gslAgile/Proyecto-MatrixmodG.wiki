@@ -51,7 +51,7 @@ Por ejemplo en el presente proyecto se las utilizo como una solución ideal para
 
 
 
-
+<< [Previus page](/introduccion/Lista_de_comandos.md) | [Home](Home.md) | Next page >>
 
 
 

@@ -177,6 +177,8 @@ RDPG1.methods->set_allocMemMode(&RDPG1, "3");
 ```
 El parámetro “3” indica el modo M_KCALLOC para la asignación de memoria en cada componente de la RDPG.
 
+
+<< [Previus page](/introduccion/Ventajas_MatrixmodG.md) | [Home](Home.md) | [Next page](/marco%20teorico%20y%20fundamentos/RedesDePetri.md) >>
 <!-- comentarios
 
  -->

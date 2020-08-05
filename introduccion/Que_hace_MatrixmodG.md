@@ -10,6 +10,8 @@ La figura 1 muestra como un código de espacio usuario puede hacer uso del drive
 La figura 2 muestra como desde el lado del kernel se reciben todas las peticiones del espacio usuario en cadenas de carácter, que son los comandos interpretados por el driver. Ante operaciones de escritura al file device /proc/matrixmodG_fd, el driver MatrixmodG siempre se encuentra interpretando los comandos y procesando las cadenas para extraer los datos adecuados de cada comando. De esta forma se puede realizar la operación asociada a la solicitud de un usuario, también durante las peticiones de lecturas al file device /proc/matrixmodG_fd, se convierten todos los datos del kernel a cadenas de carácter para enviarlos adecuadamente al espacio usuario.
 
 
+<< [Previus page](/introduccion/Que_es_MatrixmodG.md) | [Home](Home.md) | [Next page](/introduccion/Ventajas_MatrixmodG.md) >>
+
 <!-- En preparacion
 
 ### Diseño POO y uso de patrones de diseño
