@@ -102,3 +102,6 @@ Los patrones de diseño utilizados, también son validos para el espacio kernel 
 
 
 Descarga el código fuente del ejemplo [aquí](https://github.com/gslAgile/Proyecto-MatrixmodG/tree/master/ejemplos/espacio_usuario/ejemplo_POO_2).
+
+
+[<< Previus page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-3)

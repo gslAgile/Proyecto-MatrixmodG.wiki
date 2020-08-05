@@ -117,3 +117,5 @@ Como sucede en el espacio usuario, en el espacio kernel también la memoria de p
 Descarga el código fuente del ejemplo [aquí](https://github.com/gslAgile/Proyecto-MatrixmodG/tree/master/ejemplos/espacio_kernel/ejemplo_POO_4).
 
 
+
+[<< Previus page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-3) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-5)
