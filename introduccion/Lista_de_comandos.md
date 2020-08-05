@@ -178,7 +178,8 @@ RDPG1.methods->set_allocMemMode(&RDPG1, "3");
 El parámetro “3” indica el modo M_KCALLOC para la asignación de memoria en cada componente de la RDPG.
 
 <br><br>
-[<< Previus page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ventajas_MatrixmodG) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetri)
+
+[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ventajas_MatrixmodG) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetri)
 <!-- comentarios
 
  -->

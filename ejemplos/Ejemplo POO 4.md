@@ -118,4 +118,4 @@ Descarga el código fuente del ejemplo [aquí](https://github.com/gslAgile/Proye
 <br><br>
 
 
-[<< Previus page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-3) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-5)
+[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-3) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-5)
