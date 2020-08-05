@@ -34,7 +34,7 @@ Cada uno de los arcos representan las diferentes relaciones existentes entre un 
  <br><br>  
 
 #### ¿Cuál es la mayor importancia de las RdP en la computación?
-La mayor importancia de estas redes es que poseen un **modelo matemático simple**, **potente** y **altamente aplicable** a cualquier sistema de computación. A su vez el modelo matemático sirve como base para la evolución a otros tipos de redes de mayor semántica como lo son las **Redes de Petri Generalizadas**.<br><br>
+La mayor importancia de estas redes es que poseen un **modelo matemático simple**, **potente** y **altamente aplicable** a cualquier sistema de computación. A su vez el modelo matemático sirve como base para la evolución a otros tipos de redes de mayor semántica como lo son las **[Redes de Petri Generalizadas](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetriGeneralizadas)**.<br><br>
 
 #### ¿Dónde se pueden utilizar las RdP?
 Las RdP pueden aplicarse a cualquier **sistema de computación** ya que poseen un modelo matemático altamente aplicable a estos, incorporándose como un conjunto de software o firmware. Por esta ultima razón las RdP se pueden aplicar en sistemas de propósito general, sistemas embebidos o sistemas de tiempo real. <br><br>
