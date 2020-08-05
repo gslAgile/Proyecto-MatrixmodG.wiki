@@ -27,7 +27,7 @@ Noviembre de 2019, Córdoba, Argentina.
 
 **2. Fundamentos del proyecto**  
 [2.1. Redes de Petri](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetri)   
-2.2. Redes de Petri Generalizadas  
+[2.2. Redes de Petri Generalizadas](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetriGeneralizadas)   
 <!-- Comentarios
 2.3. Kernel de Linux  
 2.4. Device Drivers Linux  
