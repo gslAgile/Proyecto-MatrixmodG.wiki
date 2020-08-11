@@ -11,7 +11,7 @@ La figura 2 muestra como desde el lado del kernel se reciben todas las peticione
 
 <br><br>
 
-[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ventajas_MatrixmodG)
+[<< Anterior](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/) | [Siguiente >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ventajas_MatrixmodG)
 
 <!-- En preparacion
 

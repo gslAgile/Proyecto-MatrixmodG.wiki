@@ -16,4 +16,4 @@ struct persona_struct {
 ```
 <br><br>
 
-[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetriGeneralizadas) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)
+[<< Anterior](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetriGeneralizadas) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Siguiente >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2)

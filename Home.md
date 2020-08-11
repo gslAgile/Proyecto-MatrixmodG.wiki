@@ -13,7 +13,7 @@ Noviembre de 2019, Córdoba, Argentina.
 
 ## Índice de contenidos
 **1. Introducción**  
-[1.1. ¿Qué es MatrixModG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG)  
+[1.1. ¿Qué es MatrixModG? Instalación y características.](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_es_MatrixmodG)  
 [1.2. ¿Qué hace MatrixmodG?](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)  
 [1.3. Ventajas de usar MatrixmodG](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ventajas_MatrixmodG)   
 [1.4. Lista de comandos](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos)  
@@ -39,6 +39,7 @@ Noviembre de 2019, Córdoba, Argentina.
 <!-- Comentarios
 3.1. Programas de usuario con mayor rendimiento. 
 3.2. Memoria dinámica en el kernel ¿Quien es mejor kmalloc o vmalloc? 
+3.3. Estructura de DDL con POO en el kernel.
  -->
 
 **4. Ejemplos**  

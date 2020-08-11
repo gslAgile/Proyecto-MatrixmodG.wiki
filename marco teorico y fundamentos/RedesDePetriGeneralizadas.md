@@ -25,4 +25,4 @@ Como se observa en los ejemplos de la siguiente imagen, las RDPG ademas de los n
 <br><br>
 
 
-[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetri) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1)
+[<< Anterior](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetri) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Siguiente >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-1)

@@ -186,4 +186,4 @@ Todo esto también es valido en el espacio kernel. La definición de clases en e
 Descarga el código fuente del ejemplo [aquí](https://github.com/gslAgile/Proyecto-MatrixmodG/tree/master/ejemplos/espacio_usuario/ejemplo_POO_3).
 <br><br>
 
-[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-4)
+[<< Anterior](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-2) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Siguiente >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Ejemplo-POO-4)

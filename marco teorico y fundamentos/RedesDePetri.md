@@ -50,7 +50,7 @@ En computación, las RdP abarcan una gran variedad de areas de aplicación, algu
 Por ejemplo en el presente proyecto se las utilizo como una solución ideal para los sistemas paralelos que requieran simulación y modelado de la concurrencia en los recursos compartidos por subprocesos del sistema operativo Linux controlados desde Device Driver Linux MatrixmodG.<br><br>
 
 
-[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetriGeneralizadas)
+[<< Anterior](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Siguiente >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/RedesDePetriGeneralizadas)
 
 
 

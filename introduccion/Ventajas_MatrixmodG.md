@@ -53,7 +53,7 @@ Los resultados demuestran que la aplicación C++ que opera con el DDL MatrixmodG
 
 <br><br>
 
-[<< Previous page](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos)
+[<< Anterior](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG) | [Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki) | [Siguiente >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Lista_de_comandos)
 
 
 

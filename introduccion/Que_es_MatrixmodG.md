@@ -35,7 +35,7 @@ Los siguientes videos muestran la secuencia de pasos descritos anteriormente.
 
 <br><br>
 
-[<< Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/) | [Next page >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)
+[<< Home](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/) | [Siguiente >>](https://github.com/gslAgile/Proyecto-MatrixmodG/wiki/Que_hace_MatrixmodG)
 
 <!-- En preparacion
 
